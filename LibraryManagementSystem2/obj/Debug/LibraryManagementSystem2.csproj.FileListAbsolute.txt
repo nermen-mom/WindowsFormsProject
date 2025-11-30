@@ -1,0 +1,14 @@
+C:\Users\AMCT\Desktop\LibraryManagementSystem2\LibraryManagementSystem2\obj\Debug\LibraryManagementSystem2.csproj.AssemblyReference.cache
+C:\Users\AMCT\Desktop\LibraryManagementSystem2\LibraryManagementSystem2\obj\Debug\LibraryManagementSystem2.Properties.Resources.resources
+C:\Users\AMCT\Desktop\LibraryManagementSystem2\LibraryManagementSystem2\obj\Debug\LibraryManagementSystem2.csproj.GenerateResource.cache
+C:\Users\AMCT\Desktop\LibraryManagementSystem2\LibraryManagementSystem2\obj\Debug\LibraryManagementSystem2.csproj.CoreCompileInputs.cache
+C:\Users\AMCT\Desktop\LibraryManagementSystem2\LibraryManagementSystem2\bin\Debug\LibraryManagementSystem2.exe.config
+C:\Users\AMCT\Desktop\LibraryManagementSystem2\LibraryManagementSystem2\bin\Debug\LibraryManagementSystem2.exe
+C:\Users\AMCT\Desktop\LibraryManagementSystem2\LibraryManagementSystem2\bin\Debug\LibraryManagementSystem2.pdb
+C:\Users\AMCT\Desktop\LibraryManagementSystem2\LibraryManagementSystem2\obj\Debug\LibraryManagementSystem2.AdminForm.resources
+C:\Users\AMCT\Desktop\LibraryManagementSystem2\LibraryManagementSystem2\obj\Debug\LibraryManagementSystem2.GuestForm.resources
+C:\Users\AMCT\Desktop\LibraryManagementSystem2\LibraryManagementSystem2\obj\Debug\LibraryManagementSystem2.LoginForm.resources
+C:\Users\AMCT\Desktop\LibraryManagementSystem2\LibraryManagementSystem2\obj\Debug\LibraryManagementSystem2.UserForm.resources
+C:\Users\AMCT\Desktop\LibraryManagementSystem2\LibraryManagementSystem2\obj\Debug\LibraryManagementSystem2.exe
+C:\Users\AMCT\Desktop\LibraryManagementSystem2\LibraryManagementSystem2\obj\Debug\LibraryManagementSystem2.pdb
+C:\Users\AMCT\Desktop\LibraryManagementSystem2\LibraryManagementSystem2\obj\Debug\LibraryManagementSystem2.exe.config

@@ -1,0 +1,338 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|c:\\users\\amct\\desktop\\librarymanagementsystem2\\librarymanagementsystem2\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|solutionrelative:librarymanagementsystem2\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|c:\\users\\amct\\desktop\\librarymanagementsystem2\\librarymanagementsystem2\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|solutionrelative:librarymanagementsystem2\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|c:\\users\\amct\\desktop\\librarymanagementsystem2\\librarymanagementsystem2\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|solutionrelative:librarymanagementsystem2\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|c:\\users\\amct\\desktop\\librarymanagementsystem2\\librarymanagementsystem2\\userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|solutionrelative:librarymanagementsystem2\\userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|c:\\users\\amct\\desktop\\librarymanagementsystem2\\librarymanagementsystem2\\userform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|solutionrelative:librarymanagementsystem2\\userform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|c:\\users\\amct\\desktop\\librarymanagementsystem2\\librarymanagementsystem2\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|solutionrelative:librarymanagementsystem2\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|c:\\users\\amct\\desktop\\librarymanagementsystem2\\librarymanagementsystem2\\guestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|solutionrelative:librarymanagementsystem2\\guestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|c:\\users\\amct\\desktop\\librarymanagementsystem2\\librarymanagementsystem2\\guestform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|solutionrelative:librarymanagementsystem2\\guestform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|c:\\users\\amct\\desktop\\librarymanagementsystem2\\librarymanagementsystem2\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|solutionrelative:librarymanagementsystem2\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|c:\\users\\amct\\desktop\\librarymanagementsystem2\\librarymanagementsystem2\\userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|solutionrelative:librarymanagementsystem2\\userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|c:\\users\\amct\\desktop\\librarymanagementsystem2\\librarymanagementsystem2\\borrowrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|solutionrelative:librarymanagementsystem2\\borrowrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|c:\\users\\amct\\desktop\\librarymanagementsystem2\\librarymanagementsystem2\\librarydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|solutionrelative:librarymanagementsystem2\\librarydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|c:\\users\\amct\\desktop\\librarymanagementsystem2\\librarymanagementsystem2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|solutionrelative:librarymanagementsystem2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|c:\\users\\amct\\desktop\\librarymanagementsystem2\\librarymanagementsystem2\\adminform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|solutionrelative:librarymanagementsystem2\\adminform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|c:\\users\\amct\\desktop\\librarymanagementsystem2\\librarymanagementsystem2\\guestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|solutionrelative:librarymanagementsystem2\\guestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|c:\\users\\amct\\desktop\\librarymanagementsystem2\\librarymanagementsystem2\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|solutionrelative:librarymanagementsystem2\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|c:\\users\\amct\\desktop\\librarymanagementsystem2\\librarymanagementsystem2\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|solutionrelative:librarymanagementsystem2\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|c:\\users\\amct\\desktop\\librarymanagementsystem2\\librarymanagementsystem2\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|solutionrelative:librarymanagementsystem2\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|c:\\users\\amct\\desktop\\librarymanagementsystem2\\librarymanagementsystem2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FE3BCDBB-E897-4279-B5E8-59B0A6DA4F69}|LibraryManagementSystem2\\LibraryManagementSystem2.csproj|solutionrelative:librarymanagementsystem2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\UserForm.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem2\\UserForm.Designer.cs",
+              "ToolTip": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\UserForm.Designer.cs",
+              "RelativeToolTip": "LibraryManagementSystem2\\UserForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T20:07:04.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem2\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\LoginForm.cs",
+              "RelativeToolTip": "LibraryManagementSystem2\\LoginForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:57:18.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\AdminForm.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem2\\AdminForm.cs",
+              "ToolTip": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\AdminForm.cs [Design]",
+              "RelativeToolTip": "LibraryManagementSystem2\\AdminForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:18:11.053Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem2\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\LoginForm.cs [Design]",
+              "RelativeToolTip": "LibraryManagementSystem2\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:17:48.523Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\UserForm.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem2\\UserForm.cs",
+              "ToolTip": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\UserForm.cs [Design]",
+              "RelativeToolTip": "LibraryManagementSystem2\\UserForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:19:00.325Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\Book.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem2\\Book.cs",
+              "ToolTip": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\Book.cs",
+              "RelativeToolTip": "LibraryManagementSystem2\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:21:55.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GuestForm.cs",
+              "DocumentMoniker": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\GuestForm.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem2\\GuestForm.cs",
+              "ToolTip": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\GuestForm.cs",
+              "RelativeToolTip": "LibraryManagementSystem2\\GuestForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:59:30.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GuestForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\GuestForm.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem2\\GuestForm.Designer.cs",
+              "ToolTip": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\GuestForm.Designer.cs",
+              "RelativeToolTip": "LibraryManagementSystem2\\GuestForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T20:06:58.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminForm.cs",
+              "DocumentMoniker": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\AdminForm.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem2\\AdminForm.cs",
+              "ToolTip": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\AdminForm.cs",
+              "RelativeToolTip": "LibraryManagementSystem2\\AdminForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:58:39.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserForm.cs",
+              "DocumentMoniker": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\UserForm.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem2\\UserForm.cs",
+              "ToolTip": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\UserForm.cs",
+              "RelativeToolTip": "LibraryManagementSystem2\\UserForm.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAAEMAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:42:56.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BorrowRecord.cs",
+              "DocumentMoniker": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\BorrowRecord.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem2\\BorrowRecord.cs",
+              "ToolTip": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\BorrowRecord.cs",
+              "RelativeToolTip": "LibraryManagementSystem2\\BorrowRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:22:34.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LibraryData.cs",
+              "DocumentMoniker": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\LibraryData.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem2\\LibraryData.cs",
+              "ToolTip": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\LibraryData.cs",
+              "RelativeToolTip": "LibraryManagementSystem2\\LibraryData.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:21:39.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\Program.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem2\\Program.cs",
+              "ToolTip": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\Program.cs",
+              "RelativeToolTip": "LibraryManagementSystem2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:50:43.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AdminForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\AdminForm.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem2\\AdminForm.Designer.cs",
+              "ToolTip": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\AdminForm.Designer.cs",
+              "RelativeToolTip": "LibraryManagementSystem2\\AdminForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T20:06:52.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\App.config",
+              "RelativeDocumentMoniker": "LibraryManagementSystem2\\App.config",
+              "ToolTip": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\App.config",
+              "RelativeToolTip": "LibraryManagementSystem2\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-30T19:21:21.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GuestForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\GuestForm.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem2\\GuestForm.cs",
+              "ToolTip": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\GuestForm.cs [Design]",
+              "RelativeToolTip": "LibraryManagementSystem2\\GuestForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:19:18.178Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem2\\LoginForm.Designer.cs",
+              "ToolTip": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\LoginForm.Designer.cs",
+              "RelativeToolTip": "LibraryManagementSystem2\\LoginForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:23:49.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\User.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem2\\User.cs",
+              "ToolTip": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\User.cs",
+              "RelativeToolTip": "LibraryManagementSystem2\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:22:18.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\Form1.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem2\\Form1.cs",
+              "ToolTip": "C:\\Users\\AMCT\\Desktop\\LibraryManagementSystem2\\LibraryManagementSystem2\\Form1.cs [Design]",
+              "RelativeToolTip": "LibraryManagementSystem2\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:16:03.844Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
